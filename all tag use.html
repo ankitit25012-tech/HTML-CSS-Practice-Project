@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Practice</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML practice page">
+</head>
+
+<body>
+
+    <!-- Heading and Paragraph -->
+    <h1>My HTML Practice</h1>
+    <h2>Student Details</h2>
+    <p>Hello, I am learning HTML.</p>
+
+    <!-- Text Formatting -->
+    <b>Bold Text</b>
+    <strong>Important Text</strong>
+    <i>Italic Text</i>
+    <em>Emphasized Text</em>
+    <mark>Highlighted Text</mark>
+    <small>Small Text</small>
+    <del>Deleted Text</del>
+    <ins>Inserted Text</ins>
+
+    <p>H<sub>2</sub>O</p>
+    <p>x<sup>2</sup></p>
+
+    <!-- Line Break and Horizontal Line -->
+    <p>Hello<br>Welcome to HTML</p>
+  <hr>
+
+    <!-- Link -->
+    <a href="https://example.com" target="_blank">Visit Website</a>
+
+    <br><br>
+
+    <!-- Image -->
+    <img src="photo.jpg" alt="Student Photo" width="300" height="200">
+
+    <!-- Lists -->
+    <h2>My Subjects</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>C++</li>
+    </ul>
+
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+
+    <!-- Description List -->
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dl>
+
+    <!-- Table -->
+    <table border="1">
+
+        <caption>Student Details</caption>
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Ankit</td>
+                <td>80</td>
+            </tr>
+
+            <tr>
+                <td>Rahul</td>
+                <td>75</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td>Total</td>
+                <td>155</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <br>
+
+    <!-- Colspan -->
+    <table border="1">
+        <tr>
+            <th colspan="2">Student Details</th>
+        </tr>
+
+        <tr>
+            <td>Name</td>
+            <td>Ankit</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Rowspan -->
+    <table border="1">
+        <tr>
+            <th rowspan="2">Name</th>
+            <td>Ankit</td>
+        </tr>
+
+        <tr>
+            <td>Rahul</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Span -->
+    <p>This is <span>important</span> text.</p>
+
+    <!-- Semantic Tags -->
+    <header>
+        <h2>My Website</h2>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>About Me</h2>
+            <p>I am a B.Tech student.</p>
+        </section>
+
+        <article>
+            <h2>My Article</h2>
+            <p>This is an article.</p>
+        </article>
+
+        <aside>
+            <p>Related Information</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026</p>
+    </footer>
+
+    <!-- Form -->
+    <form>
+
+        <label for="name">Name:</label>
+        <input type="text"
+               id="name"
+               name="name"
+               placeholder="Enter your name"
+               required>
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter email">
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password"
+               id="password"
+               name="password">
+
+        <br><br>
+
+        <label>Gender:</label>
+
+        <input type="radio" name="gender" value="male">
+        Male
+
+        <input type="radio" name="gender" value="female">
+        Female
+
+        <br><br>
+
+        <label>Skills:</label>
+
+        <input type="checkbox" name="skill" value="html">
+        HTML
+
+        <input type="checkbox" name="skill" value="css">
+        CSS
+
+        <br><br>
+
+        <label for="course">Course:</label>
+
+        <select id="course" name="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="cpp">C++</option>
+        </select>
+
+        <br><br>
+
+        <label for="message">Message:</label>
+
+        <textarea id="message"
+                  name="message"
+                  rows="4"
+                  cols="30"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <br>
+
+    <!-- Figure -->
+    <figure>
+        <img src="photo.jpg" alt="Student Photo" width="200">
+        <figcaption>My Photo</figcaption>
+    </figure>
+
+    <!-- Details -->
+    <details>
+        <summary>Click to see details</summary>
+        <p>HTML is used to create the structure of a webpage.</p>
+    </details>
+
+    <!-- Code -->
+    <p>Use <code>printf()</code> in C programming.</p>
+
+    <pre>
+Hello
+    Welcome
+        to HTML
+    </pre>
+
+    <!-- Keyboard -->
+    <p>Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.</p>
+
+    <!-- Progress -->
+    <p>HTML Progress:</p>
+    <progress value="70" max="100"></progress>
+
+</body>
+</html>
